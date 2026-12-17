@@ -1,0 +1,20 @@
+{
+  "name": "agri-traffic-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SQLite-backed API for Aykel Connect traffic operations",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "express": "^5.1.0",
+    "zod": "^3.25.76"
+  }
+}
